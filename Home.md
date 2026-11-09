@@ -7,8 +7,8 @@ This Wiki contains instructions for installing, configuring, using, and developi
 ## Getting Started
 
 - [Installation](Installation) – Install stable or testing releases.
-- [Administrator Guide](Administrator-Guide) – Configure server-wide defaults.
-- [User Guide](User-Guide) – Customize your personal rewind preferences.
+- [Administrator Guide](Administrator Guide) – Configure server-wide defaults.
+- [User Guide](User Guide) – Customize your personal rewind preferences.
 - [Troubleshooting](Troubleshooting) – Find solutions to common problems.
 
 ## Development
