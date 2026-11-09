@@ -6,8 +6,8 @@ Resume Rewind is distributed through a Jellyfin plugin repository.
 
 Before installing Resume Rewind, install these two Jellyfin plugins:
 
-- **[[Plugin Pages](https://github.com/IAmParadox27/jellyfin-plugin-pages)](https://github.com/IAmParadox27/jellyfin-plugin-pages)** – Adds the navigation entry for users to access their personal Resume Rewind preferences.
-- **[[File Transformation](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation)](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation)** – Required for Plugin Pages to inject its navigation entry into the Jellyfin interface.
+- **[Plugin Pages](https://github.com/IAmParadox27/jellyfin-plugin-pages)** – Adds the navigation entry for users to access their personal Resume Rewind preferences.
+- **[File Transformation](https://github.com/IAmParadox27/jellyfin-plugin-file-transformation)** – Required for Plugin Pages to inject its navigation entry into the Jellyfin interface.
 
 Both plugins must be installed and enabled. Restart Jellyfin after installing or enabling them.
 
